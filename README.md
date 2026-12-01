@@ -378,12 +378,6 @@ lib/
 
 ### Installation
 
-Clone your repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
 Open the project directory and install dependencies:
 
 ```bash
